@@ -4,6 +4,17 @@ Updated 2026-10-06 (round 3: sync, methodology 13, publications, focus PCC-F6; E
 fresh session, per methodology 07. Derived view: on conflict, experiment verdicts win; the
 strategic record is `research-governance.json` and `manuscript-map.md` in this folder.
 
+2026-11-16: EXP-015 CONFIRMED and independently verified (PCB-034 done): every ring of two superedge blocks of F (all blocks of the
+cyclically 5-edge-connected snarks of order at most 26, the distance-5 blocks at order 28; 591,009,390 pairs) and every cyclic ring
+of three over F22 has a nonzero trace, so none of these rings lacks a Petersen coloring (rings of other lengths or
+other mixtures are not decided). PCC-F6 closes by the 2026-10-06 rule;
+the next focus is proposed to Felipe at the strategic review (PCC-F6 review note in `research-governance.json`). EXP-015 is a
+research record; no manuscript version.
+
+2026-11-19: portfolio review ([program/portfolio-review-2026-11-19.md](../portfolio-review-2026-11-19.md), decision 4): no
+external change [V]; PCC-F6 closed; current focus PCC-F5 (rank 2, 50 to 60 percent, conditional), first action the G68
+order-52 portfolio (next action 2 below), after the Boij-Soderberg opening.
+
 2026-10-30: portfolio review ([program/portfolio-review-2026-10-30.md](../portfolio-review-2026-10-30.md)): rank 1, plan unchanged; first action EXP-015 (6-poles from the cyclically 5-edge-connected snarks of order at most 28), PCC-F6 stays active.
 
 ## 1. State in one screen
@@ -18,9 +29,9 @@ Published CAOS manuscripts (all Zenodo, CC BY 4.0, not peer reviewed):
 
 | manuscript | version | DOI | result |
 |---|---|---|---|
-| consequence-audit | v0.06 (2026-10-06) | 10.5281/zenodo.23195171 | five graphs: covers, index 4, 5-CDC, flows, oddness, resistance, normal 6, parity theorem, defect 2 with all pairs critical, abnormal edges, statements (c), (d) false, Theorem 5.9 |
-| unbounded-defect | v0.02 (2026-10-06) | 10.5281/zenodo.23196817 | statement (e) of the Mattiolo-Mazzuoccolo-Mkrtchyan conjecture false (rings on 102t vertices, defect at least t, `pd(R_3) = 3`); Section 6: transfer semigroups of 6-poles, every ring of claws and Petersen superedges colorable |
-| colorable-only-by-itself | v0.01 (2026-10-06) | 10.5281/zenodo.22859075 | both 52-vertex counterexamples are colorable only by themselves (members of H_3), answering v4 Section 5.4 |
+| consequence-audit | v0.07 (2026-11-15) | 10.5281/zenodo.24239715 | five graphs: covers, index 4, 5-CDC, flows, oddness, resistance, normal 6, parity theorem, defect 2 with all pairs critical, abnormal edges, statements (c), (d) false, Theorem 5.9 |
+| unbounded-defect | v0.03 (2026-11-15) | 10.5281/zenodo.24239832 | statement (e) of the Mattiolo-Mazzuoccolo-Mkrtchyan conjecture false (rings on 102t vertices, defect at least t, `pd(R_3) = 3`); Section 6: transfer semigroups of 6-poles, every ring of claws and Petersen superedges colorable |
+| colorable-only-by-itself | v0.02 (2026-11-14) | 10.5281/zenodo.24230853 | both 52-vertex counterexamples are colorable only by themselves (members of H_3) if no counterexample has at most 38 vertices (Observation 10 of v4), answering v4 Section 5.4 |
 
 Focus record (strategic review 2026-10-06): F0, F1, F3, F4 closed; F2 dormant; F5 gated (G68 and
 the unconditional H_3 form); **F6 active**: cut-space charges and cyclically 5-edge-connected cubic

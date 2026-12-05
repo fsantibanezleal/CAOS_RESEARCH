@@ -157,8 +157,8 @@
     {
       "slug": "curvilinear-fiber-cones",
       "path": "manuscripts/huneke-wiegand/curvilinear-fiber-cones",
-      "version": "0.04",
-      "version_doi": "10.5281/zenodo.22835118",
+      "version": "0.05",
+      "version_doi": "10.5281/zenodo.24240593",
       "concept_doi": "10.5281/zenodo.21997377",
       "status": "published-focused",
       "split_action": "No split required."
@@ -166,8 +166,8 @@
     {
       "slug": "integral-connecting-annihilators",
       "path": "manuscripts/huneke-wiegand/integral-connecting-annihilators",
-      "version": "0.04",
-      "version_doi": "10.5281/zenodo.22859408",
+      "version": "0.06",
+      "version_doi": "10.5281/zenodo.24239899",
       "concept_doi": "10.5281/zenodo.22342975",
       "status": "published-focused-gated",
       "split_action": "Keep intact. Publish another version only for a canonical comparison, complete quotient, or reusable general theorem."
@@ -175,8 +175,8 @@
     {
       "slug": "gluing-extensions",
       "path": "manuscripts/huneke-wiegand/gluing-extensions",
-      "version": "0.01",
-      "version_doi": "10.5281/zenodo.23821498",
+      "version": "0.02",
+      "version_doi": "10.5281/zenodo.24240435",
       "concept_doi": "10.5281/zenodo.23821497",
       "status": "published-focused",
       "split_action": "Focused companion owning EXP-068 (main theorem) and EXP-067 (credited corollary of García-Sánchez and Leamer 2012). Published 2026-11-01 (version DOI 10.5281/zenodo.23821498)."
@@ -186,24 +186,36 @@
     {
       "start": 1,
       "end": 37,
-      "classification": "primary-manuscript-or-essential-context",
+      "classification": "primary-manuscript",
       "manuscripts": ["frobenius-minimality", "curvilinear-fiber-cones"]
     },
     {
       "start": 38,
       "end": 53,
-      "classification": "research-record-and-bridge-evidence",
+      "classification": "research-record",
       "manuscripts": []
     },
     {
       "start": 54,
       "end": 66,
-      "classification": "primary-manuscript-or-essential-context",
+      "classification": "primary-manuscript",
       "manuscripts": ["integral-connecting-annihilators"]
     },
     {
       "start": 67,
       "end": 68,
+      "classification": "companion-manuscript",
+      "manuscripts": ["gluing-extensions"]
+    },
+    {
+      "start": 69,
+      "end": 69,
+      "classification": "primary-manuscript",
+      "manuscripts": ["curvilinear-fiber-cones"]
+    },
+    {
+      "start": 70,
+      "end": 70,
       "classification": "companion-manuscript",
       "manuscripts": ["gluing-extensions"]
     }

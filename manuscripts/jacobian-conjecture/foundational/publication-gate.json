@@ -1,0 +1,22 @@
+{
+  "release_ready": true,
+  "record_id": 24358311,
+  "version": "0.16",
+  "version_doi": "10.5281/zenodo.24358311",
+  "concept_doi": "10.5281/zenodo.21503365",
+  "scope": "foundational v0.16: one sentence points to the planar certificate of Case 1 (planar v0.38); reviewed with the planar v0.38 review and re-checks; release validated by Felipe on 2026-11-19",
+  "bytes": 670736,
+  "md5": "cadcf0f9797eec34c0ef2063727d2ab4",
+  "sha256": "74b0695d85c50a91ce9aa3262543117d58b92729a70c9e1cbf53042e027a0860",
+  "tex_sha256": "2669e8d70622f9db445fa7240e161e4308c3ef9acd3e38a7f2f78efa76d6cee4",
+  "metadata_sha256": "c50649e729e34293cc267c5dd4da4718bd5c25fba1bcb028d57e27d51ec2dedc",
+  "warnings": 0,
+  "overfull": 0,
+  "underfull": 0,
+  "pages": 30,
+  "rendered_pages_reviewed": 30,
+  "qa_date": "2026-11-19",
+  "voice_gate": "clean",
+  "sole_human_author": "Felipe Santibanez-Leal",
+  "orcid": "0000-0002-0150-3246"
+}

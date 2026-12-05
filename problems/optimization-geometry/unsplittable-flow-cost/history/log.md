@@ -197,3 +197,92 @@ External status: Goemans' cost conjecture is false on Rybin's instance (announce
 Plan change (assessment): hold; refresh the dossier before EXP-005 (the field moved); check that our statement that Morell-Skutella Conjecture 1.4 falls matches the numbering in the 2022 paper and the Bérczi et al. result. New rows UFB-061 and UFB-062.
 
 Source: [portfolio review](../../../../program/portfolio-review-2026-10-30.md).
+
+## 2026-11-07 - Literature refresh before EXP-005 (UFB-061, UFB-062)
+
+- Conjecture 1.3 (Morell-Skutella 2022 Conjecture 1; cost-free, two-sided) is false in general: Bérczi, Liu, Reis,
+  Tarnawski, arXiv:2608.13983, Theorem 17 (for every k >= 4, forced deviation (9/8 - 3/(8k)) d_max). Our survivor
+  statement held on Rybin's instance only; STVZ25 Theorem 1.6 has lost its hypothesis; Conjecture 1.5 stays open.
+- Numbering: Morell and Skutella number their conjectures 1 and 2; 1.3 and 1.4 are STVZ25's labels. Records
+  corrected (RESUME, wiki 02 and 05, references; MS22's first author is Sarah Morell).
+- Afrasyab arXiv:2609.17568 realises any odd cycle in an acyclic single-source instance, with thresholds below 1
+  (79/120 for C5); arXiv:2610.16079 gives cost-preserving rounding with O(sqrt(D)) violation on D-hop instances;
+  the AFP entry formalises 58 versus 60 but not 16/15 or 2/7.
+- Open before EXP-005: Muffatti's claimed planar 9/8 lower bound (UFB-063), the SSRN paper (UFB-064), and the
+  re-scoping of UFB-037 (UFB-065). Details: `context/2026-11-07-literature-refresh.md`.
+
+## 2026-11-07 - EXP-005 CONFIRMED: alpha* >= 9/8, planar too
+
+- Muffatti's note (GitHub, 2026-08-31) read in full: Rybin's topology with demands (1, 3/4, 1), free-path fractions
+  (1/4, 1/2 + eps, 1/4) and unit-cost paid paths forces 9/8 - (3/4) eps. EXP-005 (hypothesis 50e402e9) checks it
+  exactly at three values of eps, with the same frontier value (his pricing is optimal), on planar acyclic
+  instances; a 108,000-point grid with optimal pricing tops at 69/64.
+- So alpha* >= 9/8 and alpha*_planar in [9/8, 2]; our 16/15 is the 2026 instance's own value, no longer the best
+  bound. EXP-004's family reading is withdrawn in an addendum. Preprint follow-up: UFB-066.
+
+## 2026-11-15 - EXP-006: the odd-cycle family on C5 does not reach 9/8 (UFB-065)
+
+- EXP-006 CONFIRMED (hypothesis frozen b3aea839): with the exact cutting-plane evaluator of PR #425, Afrasyab's uniform
+  C5 members have frontier value exactly 2/3 - eps at five eps (his pricing is optimal there); 572 symmetric members,
+  2,000 random non-uniform members (9,382,017 invalid draws rejected) and ten local searches (1,124 evaluations) all
+  have frontier value at most 1, the largest 42/43, so none reaches alpha* >= 9/8 (EXP-005). UFB-065 done.
+- The climbs end at values n/(n+1) with single-arc witness pricings, three still improving at their budget: whether the
+  family's supremum is 1 is UFB-067.
+- The BCD run was restarted at 19:38 as one resumable ABCD run so that stage D could finish inside its time limit; no
+  evaluation was lost (records resume by key).
+
+## 2026-11-19 - Nikolenko's series supersedes the CAOS lower bounds; focus closed, re-verification next
+
+- External refresh (portfolio review of 2026-11-19, decision 3; [transcription](../context/2026-11-19-literature-refresh.md)):
+  S. Nikolenko's Zenodo series (2026-07-30 to 2026-08-13) gives alpha* >= 1.28260069 (with A. De la Fuente's refinement)
+  and alpha*_planar >= 1.17353531974518 [V]. His planar paper of 2026-07-30 proves that 9/8 is the supremum of the
+  symmetric three-terminal template, the template whose limit point is the Muffatti family checked by EXP-005, a month
+  before Muffatti's commit of 2026-08-31.
+- Records corrected: RESUME (objects table, experiment index, a dated note), backlog UFB-066 (preprint content and
+  credit). EXP-005's verdict stands as an exact check of the family; its bound is superseded.
+- The lower-bound focus is closed as superseded (UFB-070). Next: EXP-007, an independent exact re-verification of the
+  current records in ufclib with planarity tests (UFB-068), then the preprint revision (UFB-066).
+
+## 2026-11-19 - EXP-007 CONFIRMED: the record instances re-checked independently (UFB-068)
+
+- Hypothesis 4f51d68b, frozen before the run. The thirteen instance entries were transcribed from Nikolenko's three
+  Zenodo preprints and the repository certificates (the authors' code never run), and decided with ufclib.
+- All 11 concrete entries force exactly their claimed values, including the 17-terminal instances
+  (1282494797984843521/10^18 and De la Fuente's 160325086265636045340018727271/(125 x 10^27), 131,072 routings each) and
+  the planar record 58676765987259/(5 x 10^13). The four-interval family follows (1-t)^2 (1 + 4t - t^2) - eps on a
+  41-point grid and stays below (299 - 41 sqrt 41)/32; the ternary core follows (3 - eta)^2/8 below 9/8.
+- Planarity with certificates checked by separate code: the two 17-terminal instances are non-planar (K3,3
+  subdivisions); the four-interval, K6 and seven-vertex instances are planar; so are the triangle template and the
+  ternary core, which the papers do not state.
+- The frontier value equals the claimed value on every instance (the cutting-plane evaluator finished on both
+  17-terminal instances): the authors' pricing is optimal, and re-pricing gains nothing.
+- Methodology 13 adopted for this problem the same day (focus UF-F3); next: the preprint revision (UFB-066).
+
+## 2026-11-19 - Correction: the credit and date of 9/8, and Protti's share of the planar four-terminal value
+
+- The review of the preprint revision found two misattributions in this programme's records, both re-read on the archived
+  sources. (1) Muffatti's note is dated 24 July 2026 and its Theorem states the bound 9/8 and that 9/8 is the supremum of
+  the symmetric family; the date 2026-08-31 used since 2026-11-07 is the date of the archived repository commit. The entry
+  of 2026-11-19 that gave the supremum to Nikolenko "a month before Muffatti" was wrong: Nikolenko's Proposition 5.2
+  (2026-07-30) is an independent proof, six days later. (2) Nikolenko's third preprint credits the planar value
+  (299 - 41 sqrt 41)/32 to "Protti [13] and our previous work [11]"; Protti's release is of 2026-07-23 and was not in our
+  records.
+- Corrected: RESUME, manuscript map, governance record, backlog UFB-066, wiki pages 04 and 05; addenda in the EXP-004 and
+  EXP-005 verdicts. The preprint revision carries the corrected credit (fix pass in progress); the dossier rows are
+  corrected in the same pass.
+- Cause: the archive record named the commit date as the date of the source, and the refresh compared that date with the
+  date of a preprint. A source's date is the date it prints, read on the source; the commit of the archive is recorded
+  separately.
+
+## 2026-11-19 - Preprint v0.04 published
+
+- `counterexample-verification` v0.04: 10.5281/zenodo.24384160 (38 pages, 677,983 bytes, SHA-256 e681d974abe714906a4c14ed41f20a0cba702e2de5efe0fd31e1feef070f88ec). Rewritten to the manuscript
+  content bar (12,900 words, 40 display equations, 7 figures, 12 tables, 34 references, 7 algorithms), with tables,
+  figures and numbers generated from the artifacts of EXP-001 to EXP-007 by a script that stops on a mismatch.
+- Review before release: an independent reader re-derived the seven proofs, checked 52 numbers against the artifacts and
+  recomputed three results with its own code; 10 blockers on attribution and on sentences that said more than the
+  evidence, 11 majors; a re-check found two more blockers on the order of dates (the library's first commit is of 25
+  July, after the first two public results of the series; Muffatti's note was public hours before Protti's release); a
+  closing check approved the text. The record carries its reference list, cites links and the software link.
+- The release build asked for a build with no underfull box: table cells and the bibliography are set ragged right.
+

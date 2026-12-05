@@ -1,0 +1,23 @@
+{
+  "release_ready": true,
+  "record_id": 24404456,
+  "version": "0.03",
+  "version_doi": "10.5281/zenodo.24404456",
+  "concept_doi": "10.5281/zenodo.24385386",
+  "scope": "v0.03: the results after v0.02 (the invariants of a pure pair, the strata and the family of the middle stratum, the linear family and its rule, the pairs x^e + alpha y^t, y^e + beta x^t with the theorems on the pure Hilbert function and on the pure Betti table, the explicit short pairs for p = 2e - 1 and p = 2e - 3, the filter for every exponent, the members fixed by the exchange of x and y, the state for 2 <= e <= 16 with every pair settled except (11, 3)), the title re-derived from the results; adversarial review by a reader other than the writer, fix pass, closing check, three further writer passes, review of the additions, final confirmation: approve for release",
+  "bytes": 1632714,
+  "md5": "789db54dd5354b92da38c047837d8117",
+  "sha256": "5e5faca593d00c89b506d111039283ffada858f7361335d5b689c74bcfebc055",
+  "tex_sha256": "60635d222e34c650a87a91e6095927131207d86bc262c78ccb2509b2a9b7d5bf",
+  "metadata_sha256": "0e10d4907c9ca4750152c282ff5f1e0345eee1b9b11c6d2ad8baddd3f0f3cae1",
+  "warnings": 0,
+  "overfull": 0,
+  "underfull": 0,
+  "pages": 156,
+  "rendered_pages_reviewed": 156,
+  "qa_date": "2026-11-20",
+  "voice_gate": "clean",
+  "sole_human_author": "Felipe Santibanez-Leal",
+  "orcid": "0000-0002-0150-3246",
+  "metadata_note": "after the final confirmation the six comparison signs of the description were written as HTML entities (the form Zenodo stores); the unescaped description equals the reviewed one and no other key changed"
+}

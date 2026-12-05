@@ -8,6 +8,77 @@ remain the evidence.
 
 2026-10-30: portfolio review ([program/portfolio-review-2026-10-30.md](../portfolio-review-2026-10-30.md)): rank 5 with a redirect; strategic review (JCB-098), then an independent replay of the two Laurent/Newton systems of GGHV Proposition 4.3 (JCB-099); the transverse Fitting atlas is parked.
 
+2026-11-19: planar v0.38 (10.5281/zenodo.24358296) and foundational v0.16 (10.5281/zenodo.24358311) published: the Case 1 certificate,
+the conditional exclusion of (72,108), the (9,24) bridge of the floor, the related work on unit-ideal certificates.
+JC-F4's success gate is met in full; the next focus is decided at the portfolio review of 2026-11-19.
+
+2026-11-19: portfolio review ([program/portfolio-review-2026-11-19.md](../portfolio-review-2026-11-19.md), decision 2):
+JC-F4 closed. C. D. Long (arXiv:2609.16178 v1, unrefereed) claims that the Mathieu conjecture fails on every nonabelian
+compact connected Lie group: polynomials A, P, Q with all pure moments of P zero and
+I_G(Q^s P^m) = c_m binom(m-1, s-1) I_G(A^(4m+s)) > 0, c_m = 4^m (m!)^2/(2m+1)! [V]. The cascade (v0.10) states the open
+range SU(N), 3 <= N <= 14. New current focus JC-F7: an exact replay of the construction on SU(2) and SU(3), then
+cascade v0.11. JC-F5 stays proposed with its preflight (count the [125,150] configurations, derive one system).
+
+2026-11-19: EXP-148 CONFIRMED (JCB-108): on SU(N), N = 2..16, Long's P and Q (through the first column) have
+I(P^m) = 0 and I(Q^s P^m) = c_m binom(m-1, s-1) (2)_(4m+s)/(N)_(4m+s) exactly in 950 cells (m <= 8), by three
+integration routes independent of the paper's proof and the constant-term route, with six controls. The statement for
+every m rests on the derivation in the EXP-148 hypothesis (to be reviewed). Next: cascade v0.11, where the Mathieu row
+becomes false for every SU(N), N >= 2.
+
+2026-11-19: cascade v0.11 published (10.5281/zenodo.24382142; 45 pages): the Mathieu row is false for SU(N), every N >= 2, with the
+proof for SU(N) in the paper (reviewed by an independent re-derivation) and EXP-148 as its exact check. JC-F7's success
+gate is met; the next focus (JC-F5 with its preflight, or JC-F6) is chosen at the next strategic review.
+
+2026-11-16: EXP-147 CONFIRMED (JCB-107 closed): GGHV Theorem 5.1 applies to the three polygon classes of Proposition 4.2
+as printed, so the (9,24) case (max deg 99) of the floor is discarded by a printed theorem and the floor 125 no longer
+inherits the bridging gap the July audit found. Pending: the planar v0.38 draft still discloses the gap; its fix pass
+replaces that disclosure with EXP-147 before release.
+
+2026-11-16: EXP-146 CONFIRMED (JCB-103 closed): Case 1 of GGHV Proposition 4.3 for (72,108) is empty. Both branch ideals
+(q1 = +c, -c over L = Q[y]/(y^5 - y^4 + 3y^3 + 3y^2 + 26)) are certified as the unit ideal by single-prime resultant-chain
+trees with support-proven degree bounds and monomial Rabinowitsch splits, at p1 = 536870909, replayed at p2 = 536870879
+and by Singular, after an adversarial review, a fix pass, a full rerun, a final check and re-checks. With EXP-137 (Case 2)
+and conditionally on Proposition 4.3 being exhaustive and on the encoding of its polygons, no Keller pair has degrees
+(72,108) or (108,72), so a counterexample to JC(2) has max deg >= 125 (GGHV Theorem 2.1). Priority for the exclusion is
+Helali's. Methodology 13 adopted at this review (`research-governance.json`, `manuscript-map.md`; current focus JC-F4,
+success gate met; JC-F5 and JC-F6 proposed). Next: planar v0.38 (drafted in CAOS_MANAGE; publication waits for Felipe's
+validation of the closure phrasing) and foundational v0.16 (one pointer sentence).
+
+2026-11-16: cascade v0.10 published (10.5281/zenodo.24269044): every located primary statement now carries its page (the arXiv
+versions read, with the stated journal and author-copy exceptions); four citations corrected (Tsuchimoto's priority in
+Belov-Kanel and Kontsevich's Remark 3; Long's remark after Corollary 5.2; the source of Wilson's wording; Zhao's
+Eq. (3.20) and Proposition 3.8 behind the potential check, Corollary 3.9 being misprinted); de Bondt's JC(12,3) [V] and
+HJC(18,3), VC(34,4), HVC(36,4), the dimension-90 cubic-linear map and dimensions 28 and 30 [U] (a claimed counterexample
+whose object is neither displayed in the source nor run here is [U]). Review by five lenses with adversarial
+verification (44 of 46 findings confirmed), fix pass, re-check, release with the measured approval record (JCB-105).
+
+2026-11-15: cascade v0.09 published (10.5281/zenodo.24239949): the full revision from the independent audit, with the
+Poisson row machine-verified at n = 2 by EXP-144 (Long's map recomputed exactly from arXiv:2608.23777v1).
+
+2026-11-15: planar v0.37 published (10.5281/zenodo.24240037): the full revision from the independent audit; the
+half-plane theorem, stated as proved for all partner degrees in v0.36, holds on its certified windows and
+is a conjecture beyond them (errata on EXP-051 and EXP-048); the incidence-map description is credited to
+T. Tao's public post of 2026-07-21.
+
+2026-11-15: foundational v0.15 published (10.5281/zenodo.24240161): it corrects v0.14, which stated that the
+announced map is surjective over R and that the plane C = 0 is asymptotic; the image is the complement of the
+curve Gamma of triple roots of W, and the fibers over (A, B, 0) have three points off B^2 = 16A (EXP-145).
+
+2026-11-14: correction versions published after an independent audit and review: cascade v0.08 (10.5281/zenodo.24226220, Poisson(2) false), foundational v0.14 (10.5281/zenodo.24226224, rigidity affine for one zero weight), planar v0.36 (10.5281/zenodo.24226225, fifth exclusion on its certified grid, tower lemma for non-proper-power tops, modular covector exclusions). Errata in EXP-010, EXP-044, EXP-046. The full revisions the audit asks for (methods, tables, related work) remain to be done.
+
+## Current checkpoint, 2026-11-08
+
+- JCB-103 (an independent certificate that Case 1 is empty) is open, with a measured lower bound on its cost.
+  EXP-139 (degree-35 field) and EXP-140 (the quintic subfield L, after an exact weight-vector reduction) did not
+  finish exact standard bases in 6 hours each. EXP-141 (multi-modular cofactor certificate over L, with L rewritten
+  by PARI polredabs as Q[y]/(y^5 - y^4 + 3y^3 + 3y^2 + 26)): UNKNOWN at 6,049 primes, heights above about 28,000
+  digits. EXP-142: E2 = a2 (q1^2 - c^2)^2 exactly with c in L, so Case 1 splits into the branches q1 = +c and -c;
+  UNKNOWN at about 6,080 primes per branch. EXP-143: the branches continued to about 20,200 primes each, UNKNOWN,
+  heights above about 94,000 digits. Every prime of every run was lucky and every gate passed. Structure found on
+  the way is in `EXP-142/structure.md`; none of it gives a shorter certificate. Next: shrink the input heights (an
+  L-valued change of variables) or find a smaller exact object before spending more primes.
+- JCB-102 done: three 2026 papers read; JC(2) open in all three.
+
 ## Current checkpoint, 2026-11-02
 
 - EXP-137: Helali's claimed exclusion of (72,108) is verified in part by independent code. Our derivation

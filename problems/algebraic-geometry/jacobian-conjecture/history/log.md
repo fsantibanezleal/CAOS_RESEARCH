@@ -1765,3 +1765,187 @@ Source: [portfolio review](../../../../program/portfolio-review-2026-10-30.md).
   Partial results so far: the J4 compatibility ideal is zero-dimensional of multiplicity 35, with an a7
   eliminant of degree 35 in powers of a7^7 only; a Singular standard basis of a 25-generator Case 2 input
   returns the unit ideal (provenance of that input still to be stated in the results).
+
+## 2026-11-06 to 2026-11-08 - JCB-103: exact and multi-modular attempts on Case 1
+
+- EXP-139 (exact std over the degree-35 field) and EXP-140 (over the quintic subfield Q(u^7)): UNKNOWN at 6 hours.
+- EXP-141: L rewritten as Q[y]/(y^5 - y^4 + 3y^3 + 3y^2 + 26); cofactor certificate by lifts at the five roots of
+  the defining polynomial modulo primes near 2^31, CRT and rational reconstruction; gates pass (a planted
+  certificate recovered and verified twice); UNKNOWN at 6,049 primes, heights above about 28,000 digits.
+- EXP-142: E1 is proportional to E2 and E2 = a2 (q1^2 - c^2)^2 over L, so Case 1 splits into two branches of nine
+  equations in five variables; UNKNOWN at about 6,080 primes per branch.
+- EXP-143: the branches continued to about 20,200 primes each: UNKNOWN, heights above about 94,000 digits.
+- Structure recorded in EXP-142/structure.md (a small quadric in q0, q2, q4; every branch equation linear in q5;
+  rank 8; 100 to 138 points for near-minimal subsets); none shortens the certificate.
+
+## 2026-11-14 - Correction versions of the three manuscripts published
+
+An independent audit of the three Jacobian manuscripts (2026-11-11) found four blocking errors; a second independent
+review approved the corrections before release.
+- Cascade v0.08 (10.5281/zenodo.24226220): Poisson(2) is false (explicit counterexample of Long, arXiv:2608.23777,
+  read 2026-11-07), so Poisson(n) fails for every n >= 2 and only index 1 is open; implication sources are stated as
+  located except Mathieu's 1997 paper (the link rests on Zwart's review); new title "the Cascade of Implications".
+- Foundational v0.14 (10.5281/zenodo.24226224): 2D equivariant rigidity is linear for weights (w1, -w2) with
+  w2 >= 1 and affine, (f0 x, g0 y + c), for one zero weight, with a short proof; (x, y + 1) is an equivariant affine
+  Keller map for weights (1, 0). Mathieu is false for SU(N), N >= 15 (EXP-138).
+- Planar v0.36 (10.5281/zenodo.24226225): the all-degree fifth exclusion is stated on the six EXP-042 grid shapes
+  with a primitive top; the tower lemma holds for tops that are not proper powers; the covector exclusions through
+  degree 3 are modular (infeasible modulo two primes), so d0 >= 4 in that sense; the pinned ladder does not
+  terminate (EXP-064).
+- Errata appended to the EXP-010, EXP-044 and EXP-046 verdicts.
+
+## 2026-11-15 - EXP-144 and cascade v0.09 (10.5281/zenodo.24239949)
+
+- EXP-144 PASS (hypothesis 13068989): Long's rank-two Poisson map, transcribed from the arXiv v1 PDF and checked
+  against its printed size table, is a Poisson endomorphism of P_2 (the six bracket identities symbolically and at 50
+  random rational points), has det JF = 1, its fiber over (0, 1/8, 0, 0) is exactly the three printed points (lex
+  Groebner basis, quotient dimension 3), and R = x(2 - 3xq) is reducible; two perturbation controls fail the checker. The
+  v0.09 review planted seven wrong polynomials, all caught.
+- Cascade v0.09: revision from the independent audit (CAOS_MANAGE `wip/caos-research/msaudit-jac-2026-11-10.md`, D1): a
+  status table of seven neighbouring conjectures with located implications, indices and evidence marks (derived steps
+  marked [D]; the Image conjecture credited to Zhao, its implication to the generalized vanishing conjecture [U]), the
+  Poisson row [MV] at n = 2 through EXP-144, five algorithms with soundness propositions, validation, ablation, 43
+  references including the Markus-Yamabe counterexample (Cima et al., Adv. Math. 131, 1997). Independent review: CHANGES
+  REQUIRED (2 blockers), re-check APPROVE. Follow-ups: JCB-105.
+- Release: 39 gates passed; 32 pages, 590,456 bytes, SHA-256
+  abae32480123a9eef3b2d29ad4d1bcce2394766b1ce962583886a9c7531728e5.
+
+## 2026-11-15 - planar v0.37 (10.5281/zenodo.24240037); errata on EXP-051 and EXP-048
+
+- Revision from the independent audit (CAOS_MANAGE `wip/caos-research/msaudit-jac-2026-11-10.md`, D3): the fifth
+  exclusion restricted to the six certified grid shapes, the unproved `T = b x^d` case removed from the tower lemma, the
+  truncation ladder from the current verdicts, the (72,108) part around GGHV Proposition 4.3 with the Case 1 certificate
+  attempts (EXP-139 to EXP-143) and their cost, atlas, exclusion and frontier tables generated from the records, six
+  algorithms, full proofs of the window theorems, an ablation and a notation table.
+- Independent review (CAOS_MANAGE `wip/caos-research/jc-planar-v037-review-2026-11-14.md`): CHANGES REQUIRED with two
+  blockers, re-check APPROVE. (1) The incidence-map description of the 2026 counterexample is credited to T. Tao's
+  public post "A digestion of the Jacobian conjecture counterexample" (2026-07-21); the programme's re-verification
+  (EXP-086 to EXP-090) and its extension across n are its own. (2) The half-plane theorem was stated in v0.36 as proved
+  for every partner degree; one ingredient of its record fails at the paper's degree-32 and degree-72 samples, so v0.37
+  states it on the certified windows and as a conjecture beyond; errata appended to the EXP-051 and EXP-048 verdicts.
+- Release: 39 gates passed; 51 pages, 722,853 bytes, SHA-256
+  f8fea6a7ba16ddf43e51133de4097416633e6a33d9b0c2785ca06313f06f3dd4.
+
+## 2026-11-15 - correction: the announced map is not surjective; EXP-145; foundational v0.15 (10.5281/zenodo.24240161)
+
+- The foundational v0.15 writer derived, and EXP-145 (hypothesis 46aea773, CONFIRMED) checked exactly, that the fiber of
+  F over every point of Gamma = {(4/(27c^2), 4/(3c), c) : c != 0} is empty (W has a triple root there; Groebner basis [1]
+  with c inverted), so the image of F is C^3 minus Gamma and F is not surjective over C or over R; and that the fibers over
+  (A, B, 0) have three points when B^2 != 16A, so the plane C = 0 is not asymptotic (A(F) is the surface Sigma = 0).
+  EXP-007 item 4 (one point over generic (A, B, 0)) kept only rational solutions; EXP-011 item 4 (surjective over R) did
+  not meet Gamma on its grid. Both verdicts and item 2 of EXP-007 are superseded in part by EXP-145 (not edited); the
+  entries of this log on 2026-07-20 that state them stand as records of that day.
+- Foundational v0.15: the correction stated in the abstract, the introduction and the Zenodo record; the full revision
+  from the independent audit (D2): related work, methods with four algorithms, the constructor proof, the degree law and
+  the minimality restricted to the verified seeds, tables and figures generated from the artifacts, validation. Independent
+  review (CAOS_MANAGE `wip/caos-research/jc-foundational-v015-review-2026-11-14.md`): CHANGES REQUIRED (the correction was
+  not communicated), re-check APPROVE. The wiki pages 02 to 05, `state.md` and the backlog were corrected; errata on EXP-004
+  and EXP-008 record that no all-d derivation exists. The published v0.14 record stands as published.
+- Release: 39 gates passed; 30 pages, 670,311 bytes, SHA-256
+  aa7de7e613b5c57dca56507786706bd493d459c21d1ff1f38cf85cfb547199bc.
+
+## 2026-11-16 - cascade v0.10 published (10.5281/zenodo.24269044)
+
+- JCB-105 (literature part): every located primary statement carries its page in the version read (CAOS_MANAGE
+  `wip/caos-research/jcb105-sources-2026-11-15.md`, all 13 EXP-136 source digests equal); four citation corrections; de
+  Bondt's arXiv:2610.24889 indices JC(12,3), HJC(18,3), VC(34,4), HVC(36,4) defined from page 1 and marked under the rule
+  that a claimed counterexample whose object is neither displayed in the source nor run here is [U] (JC(12,3) [V]: its
+  maps are displayed, pp. 24 to 27); Zhao's Corollary 3.9 found misprinted (Delta^2 P for Delta(P^2)), the potential check
+  now cites Eq. (3.20) and Proposition 3.8; EXP-136 `sources.md` Wilson wording corrected with a dated note.
+- Review (CAOS_MANAGE `wip/caos-research/jc-cascade-v010-review-2026-11-15.md`): five lenses, every blocker or major
+  finding verified by three skeptics, 44 of 46 findings confirmed, RELEASE AFTER FIXES (two blockers in the first draft's
+  de Bondt paragraph: the Theorem 5.1 hypotheses and the AI-authorship sentence); fix pass and re-check
+  (`wip/caos-research/jc-cascade-v010-recheck-2026-11-15.md`): 20 of 21 fixes correct, the remaining version_notes change
+  and three recommended text fixes applied before release.
+- Release: release.py set-doi, build (0 warnings, 0 overfull, 0 underfull), render (35 pages reviewed), approve (measured
+  approval record), freeze, publish: 39 gates passed; 35 pages, 616,102 bytes, SHA-256 2df59a7f76061b3def880dddec6dc820afb7b493e46df90d3b537ce661586416.
+
+## 2026-11-16 - EXP-144 addendum 1: reproducibility hardening (JCB-105)
+
+- Declared in EXP-144 `hypothesis.md` before its code ran (commit 327d7171): the source PDF read from a data-root argument
+  (no drive path in the code; a missing data root exits 2 and writes nothing), the box of the P4 standard-monomial count
+  checked against the pure powers of the lex basis (k = [1, 2, 1, 2] within the box [8, 8, 8, 8]), the Python and sympy
+  versions recorded, two tests (the P2 bracket matrix pinned; control C2 is exactly 125 to 126), and a rerun compared key
+  by key with a pinned copy of the pre-addendum results (19 keys, all reproduce).
+- Verification (CAOS_MANAGE `wip/caos-research/jc-exp144-addendum-verify-2026-11-15.md`): independent reruns reproduce every
+  value; five findings (F1 major: the comparison baseline was the live file) closed by a fix pass with tests and mutation
+  checks; re-check CLOSED (`wip/caos-research/jc-exp144-addendum-recheck-2026-11-16.md`). The verdict word is unchanged.
+
+## 2026-11-16 - EXP-146: Case 1 of GGHV Proposition 4.3 certified empty (JCB-103 closed)
+
+- Hypothesis frozen 2026-11-15 (8133b594) before any code: single-prime resultant-chain certificates with support-proven
+  degree bounds (rules M1 to M5 with proofs), Rabinowitsch splits in monomial coordinates w = a + b v with exact division
+  by w^L, the tree rule, gates G0 to G5, a second prime and Singular as the second implementation.
+- Result (verdict CONFIRMED): both branch ideals I_+ and I_- of EXP-142 (q1 = +c, -c over L = Q[y]/(P)) are the unit
+  ideal, each certified by the same three-leaf tree at (p1, r1) = (536870909, 505390653), every degree proven by M4,
+  replayed at (p2, r2) = (536870879, 12005842); Singular digests agree (153 per branch, 18 constants, 0 mismatches). With
+  EXP-142's exact reduction, Case 1 has no solution over the algebraic closure of Q. With Case 2 (EXP-137) and
+  conditionally on Proposition 4.3 being exhaustive and on the encoding of its polygons, no Keller pair has degrees
+  (72,108) or (108,72); by GGHV Theorem 2.1 a counterexample to JC(2) then has max deg >= 125. Priority for the
+  exclusion is Helali's (first claim, conditional on the same reduction) and Guo's.
+- Validation: an adversarial review in five lenses with skeptics (CAOS_MANAGE `wip/caos-research/jc-exp146-review-2026-11-15.md`;
+  among its checks one leaf set per branch recomputed at third primes, 268435399 and 399999949, by scripts that do not
+  import the experiment's code), a fix pass in code and tests (5f6d6a75), a full rerun with the strengthened gates by the
+  coordinating session (1,854 s; 0 differences against the first certificates, `compare_slp.py`), a records pass, a final
+  check in three lenses (`jc-exp146-final-check-2026-11-16.md`: artifacts and reproduction recordable, five text fixes in
+  the verdict), and two re-checks of those fixes (`jc-exp146-vfix-recheck-2026-11-16.md`: RECORDABLE at 67f9d0e9). The
+  mutant M1c (the composed-bound mutant with the w = 0 entry unlowered, 2,109 violations) was added on the way.
+- Strategic review (methodology 13): this success gate triggers the review; the program adopts methodology 13 with its
+  governance record and manuscript map (`program/jacobian-conjecture/research-governance.json`, `manuscript-map.md`). Next:
+  planar v0.38 carries the result; its publication waits for Felipe's validation of the closure phrasing
+  (`program/jacobian-conjecture/72108-closure-statement.md`).
+
+## 2026-11-16 - EXP-147: the (9,24) case of the floor is discarded by GGHV's printed Theorem 5.1 (JCB-107 closed)
+
+- Hypothesis frozen (4d26fbdf) before any code: GGHV 2022 Theorem 5.1 against the three polygon classes of Proposition 4.2.
+- Result (CONFIRMED): in every class [P,Q] = x (g = 0), P and Q are polynomials (all corners in the first quadrant), and the
+  starting and end points required by Theorem 5.1 hold under GGV1's counterclockwise definition: en_{3,-1} = st_{1,0} = (6,16)
+  and en_{1,0} = st_{-1,1} = (6,18) for P, the same with (9,24) and (9,27) for Q; the edge after (6,18) has normal (-1,1),
+  (-2,1) or (-3,1), so no shift is needed (Corollary 5.7 needed one for (9,27)). Controls: the unshifted Corollary 5.7
+  polygon fails, the paper's usage at line 380 is reproduced, the clockwise mutant fails in every class, a planted polygon
+  fails. Sources archived with SHA-256 in the data root (`sources/gghv/`: arXiv:2204.14178, 1401.1784, 1708.07936, e-prints,
+  extracted TeX and PDFs).
+- Consequence: the floor statement no longer inherits the (66,99) bridging gap of the 2026-07-22 audit (D1, item 6): with
+  EXP-137 and EXP-146, a counterexample to JC(2) has max deg >= 125, conditional on Proposition 4.3 being exhaustive, on the
+  encoding of its polygons and on the rest of GGHV's printed argument.
+
+## 2026-11-19 - planar v0.38 and foundational v0.16 published
+
+- Planar v0.38 (10.5281/zenodo.24358296; 68 pages, 882,860 bytes, SHA-256 53db56c9c7d472235cd6f6be79a4a8f8bd827a03f14df1b4fb582c2bbfb36105): the EXP-146 certificate that
+  Case 1 is empty (Algorithm A7, its correctness theorem with proofs, the trees, gates and independent checks at a second
+  prime, in Singular and at third primes, archived in EXP-146 `independent-checks/` with the inputs), the conditional
+  exclusion of (72,108) and (108,72), the (9,24) step of the floor checked against GGHV Theorem 5.1 (EXP-147), and a
+  related-work group on unit-ideal certificates from verified primary sources. Review (four lenses, skeptics; APPROVE AFTER
+  FIXES, none refuted), two fix passes, two re-checks (RELEASABLE), precision fixes; release.py: build and render clean,
+  every page looked at, approval record, 39 gates.
+- Foundational v0.16 (10.5281/zenodo.24358311; 30 pages, SHA-256 74b0695d85c50a91ce9aa3262543117d58b92729a70c9e1cbf53042e027a0860): one sentence points to the planar certificate.
+- Felipe validated the closure phrasing on 2026-11-19 (in reply to the question with the abstract's exclusion sentence:
+  "update the manuscripts required"); recorded in `program/jacobian-conjecture/72108-closure-statement.md`.
+
+## 2026-11-19 - EXP-148 CONFIRMED: Long's universal pair violates the Mathieu conjecture on SU(N), 2 <= N <= 16 (JC-F7)
+
+- Portfolio review of 2026-11-19: JC-F4 closed; new focus JC-F7 on C. D. Long, arXiv:2609.16178 v1 (the Mathieu
+  conjecture claimed false on every nonabelian compact connected Lie group). Preflight: the paper read in full, the pair
+  P = (a + u)(a^2 v - (2a + u) tau^2), Q = u made explicit through the first column (z0 = g11, z1 = g21), nine possible
+  gaps listed, none an error.
+- EXP-148 (hypothesis f6aa87e6, frozen before the run): 950 exact cells, N = 2..16, m up to 8, by complex sphere moments,
+  real sphere moments, Weingarten calculus on U(N) (N <= 6, degree <= 5; 1,198,080 pairs of permutations) and the
+  constant-term reduction on S^3: I(P^m) = 0 and I(Q^s P^m) = c_m binom(m-1, s-1) (2)_(4m+s)/(N)_(4m+s) in every cell, no
+  disagreement between routes, six controls behaving as declared. 4.4 s.
+- The cascade's Mathieu row (v0.10: open for 3 <= N <= 14) is superseded by the direct construction; the statement for
+  every m rests on the three-step derivation in the hypothesis (first column uniform, constant-term identity, radial
+  transfer), to be reviewed before cascade v0.11.
+
+## 2026-11-19 - cascade v0.11 published
+
+- Cascade v0.11 (10.5281/zenodo.24382142; 45 pages, 716,901 bytes, SHA-256 23c0d679be77d22e21a01bf1f2ce75e4ec59668168ce16e9123c348e99aa754d): the Mathieu row is false for SU(N), every N >= 2. A new
+  subsection proves the moment identities of Long's pair for SU(N) (first column uniform on the sphere; laws on the
+  sphere; the constant-term identity on S^3; the transfer), EXP-148 reproduces them in 950 exact cells, and every
+  statement of the former open range 3 <= N <= 14 is rewritten as a statement about the located proofs. The Weingarten
+  formula is cited from Collins and Sniady (Proposition 2.3 and Corollary 2.4) and the source archived.
+- Review: an adversarial reviewer re-derived the four proof steps independently and recomputed three values; findings
+  (one blocker word on the scope of Long's theorem, three majors on what the routes do and do not use and on the
+  Weingarten citation, minors) fixed in one pass; re-check: approve, 0 blockers. release.py: build and render clean, 45
+  pages viewed, approval record, 39 gates.
+- JC-F7's success gate is met; JCB-108 done.
+

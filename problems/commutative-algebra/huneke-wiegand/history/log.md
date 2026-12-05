@@ -2159,3 +2159,100 @@ Source: [portfolio review](../../../../program/portfolio-review-2026-10-30.md).
   publish call was refused by the session's permission policy and waits for Felipe (HWB-100).
 - E: (data root) was not mounted; the 2012 source was re-fetched to the temp root and matched its pinned
   SHA-256; its archive copy waits for the data root.
+
+## 2026-11-14 - correction: integral-connecting-annihilators v0.05
+
+An independent audit (2026-11-11) found that Theorem 9.1 displayed Pi_58 M_p s_(p,r) = -x_(0,r,p-2-r), which holds for
+even p only: by the signed-row definition, x_(0r) = (-1)^p times the unsigned K row, and the face is minus the unsigned
+row. v0.05 (10.5281/zenodo.24228302) states (-1)^(p+1) x_(0,r,p-2-r); the vanishing of the two endpoint rows and every
+other result are unchanged; EXP-066 checks the unsigned-row form. Re-checked by the auditor before release.
+
+## 2026-11-14 - EXP-069 and EXP-070: validations asked by the independent manuscript audit
+
+- EXP-069 CONFIRMED (hypothesis frozen a1974bc0): the 16 Presburger obligations of EXP-026, rebuilt by EXP-026's own
+  code with query digests equal to the certified ones (16 of 16), are decided `unsat` by cvc5 1.4.2 (13.98 s in all)
+  and again by Z3 on the exported SMT-LIB text; four perturbed controls are `sat` for both solvers, and an exact
+  evaluator accepts each cvc5 model. Theorem 7.2 of the curvilinear paper is machine-verified by two independent solvers
+  (no proof object checked, so not derived).
+- EXP-070 CONFIRMED: the EXP-068 gluing law, characterization and Hilbert identity hold on 48 gluings of Pham's
+  semigroup with `(0,14)`, `C_4` with `(0,24)`, `C_5` with `(0,30)` and the control Pham `(0,1)` with six small
+  partners; 36 cases have a counterexample factor, and in the 18 with a principal partner ideal the extension is itself
+  a counterexample (torsion length 0); the independent auditor (no shared code) agrees on all 48; both controls pass.
+  The counterexample-by-counterexample gluings stay out of direct reach (declared in the hypothesis).
+- Audit: CAOS_MANAGE `wip/caos-research/msaudit-hw-other-2026-11-10.md` (D1 plan item 2, D2 plan item 1); delegation
+  report `wip/caos-research/hw-exp069-exp070-2026-11-14.md`, re-checked by the coordinating session (EXP-069 rerun
+  reproduces P1 to P4; nine tests pass).
+
+## 2026-11-15 - integral-connecting-annihilators v0.06 published (10.5281/zenodo.24239899)
+
+- Revision from the independent audit (CAOS_MANAGE `wip/caos-research/msaudit-hw-other-2026-11-10.md`, D3): a problem
+  and context section (the conjecture, its disproofs by Pham and by Christensen-Gerko-Iyengar), related work, the
+  identification of the explicit matrix with the Koszul-strand block stated as a premise (reconstructed independently at
+  p = 8, computed by one canonical program at p = 9 and 10, conjectural beyond), algorithms with costs and commands,
+  notation and hypotheses tables, the p = 8 to 11 carrier comparison, six figures generated from the artifacts, and the
+  title "A quadratic family of integral two-torsion classes in the cokernel of an explicit Koszul-strand presentation". Theorem 9.1 of v0.05 is Theorem 11.1.
+- Independent review (CAOS_MANAGE `wip/caos-research/hw-integral-v06-review-2026-11-14.md`): CHANGES REQUIRED (2
+  blockers: the printed title, the Huneke-Wiegand 1994 DOI, which is 10.1007/BF01459794), re-check APPROVE. The same
+  wrong DOI is in the consolidated frobenius-minimality record (frozen) and was corrected in the curvilinear and gluing
+  revisions.
+- The depth checker's uncertainty finding is waived in the release record: every reported number is an exact integer or
+  finite-field result.
+- Release: 39 gates passed; 39 pages, 832,113 bytes, SHA-256
+  dbd075381b284484cfe5f4c015fba8dba6944441917013193a8ac925f92102e6.
+
+## 2026-11-15 - gluing-extensions v0.02 published (10.5281/zenodo.24240435)
+
+- Revision from the independent audit (CAOS_MANAGE `wip/caos-research/msaudit-hw-other-2026-11-10.md`, D2): the
+  validation now includes counterexample factors (EXP-070: 48 gluings with large factors, 36 with a counterexample factor,
+  18 extensions themselves counterexamples); algorithms with the degree bound proved; results tables and figures generated
+  from the EXP-068 and EXP-070 artifacts; every citation pointer checked on arXiv:1211.2896v1 and arXiv:1211.4554v1; the
+  gluing definition with Frobenius number and symmetry derived; the completed case by flat base change; the ring-level
+  claim restricted to R_i = k[Gamma_i]; a claim audit with evidence marks; the Huneke-Wiegand 1994 DOI corrected to
+  10.1007/BF01459794. The counterexample-by-counterexample gluings (Examples 5.4, 5.5) are not computed directly.
+- Independent review (CAOS_MANAGE `wip/caos-research/hw-gluing-v02-review-2026-11-14.md`): CHANGES REQUIRED (the
+  validation count), re-check APPROVE.
+- Release: 39 gates passed; 27 pages, 773,736 bytes, SHA-256 1e20b8d6f1d4540e6b08d9f637d592c5ce0afaaa2f271ea364a17e086c572acb.
+
+## 2026-11-15 - curvilinear-fiber-cones v0.05 published (10.5281/zenodo.24240593)
+
+- Revision from the independent audit (CAOS_MANAGE `wip/caos-research/msaudit-hw-other-2026-11-10.md`, D1): the evidence
+  classes made exact: the cubic and quartic classification of the grevlex staircase is machine-verified by Z3 and cvc5 on
+  identical queries (EXP-026, EXP-069); the sumset identity, the value congruence (EXP-022 proof section 1) and the
+  zero-relation counts of Appendix C are derived for every p >= 4; the 16 Presburger obligations are printed; the imported
+  input points at exact theorems of the consolidated paper; the Betti section is updated from EXP-027 to EXP-035; five
+  algorithms with costs and hashes, results tables, controls, related work, a singular title.
+- Independent review (CAOS_MANAGE `wip/caos-research/hw-curvilinear-v05-review-2026-11-15.md`): CHANGES REQUIRED (evidence
+  labels), re-check CHANGES REQUIRED (the Appendix C justification), re-check 2 APPROVE. Records corrected in the EXP-026
+  and EXP-025 verdicts (audit time 0.819 s from its artifact; the value congruence attributed to EXP-022); the hash-frozen
+  proof.md premises are unchanged.
+- Release: 39 gates passed; 32 pages, 752,762 bytes, SHA-256 47db8722e14c67f3ad5edbce09da3247a9335449fd6724e0178fc7c13271b9b2.
+
+## 2026-11-15 - EXP-067 addendum 1: validation hardening (HWB-095)
+
+- The pre-merge review of 2026-09-24 found that EXP-067's auditor did not recompute the `E` and `D` transfer sets or rerun
+  the controls, and that the noncoprime controls exercised no rejection path. Addendum 1 (declared in `hypothesis.md`,
+  commit 08fccb93, before any of its code ran) adds an independent audit `audit_v2.py`: complete `E^(q)` and `D^(q)`
+  recomputed and compared element by element with `24p*N + q*E` and `24p*N + q*D`, rigidity recomputed, the base premise by
+  full membership masks, the embedding dimension by minimality, the gap status of `q*s` recorded, the `<4,5>` control
+  rerun, and the producer's real refusal of ten noncoprime pairs observed. All predictions hold in the 72 cases; the
+  verdict stays CONFIRMED.
+- Verification (CAOS_MANAGE `wip/caos-research/hw-hwb095-verify-2026-11-15.md`): an independent recomputation with its own
+  code reproduces H1, H2, H4 and H5 in all 72 cases with 0 mismatches; five findings (F1 major: the refusal gate accepted
+  any exception; F2 to F5 minor) closed by a fix pass with tests that fail before the fix, and a re-check (CAOS_MANAGE
+  `wip/caos-research/hw-hwb095-recheck-2026-11-15.md`, verdict CLOSED). Artifact aggregate SHA-256
+  856212806bef7fa24e8c2ceaad28004528dffc08f7225d4d327a506fa61966d1.
+
+## 2026-11-16 - HWB-096: the research governance guard checks each manuscript's own records
+
+- `scripts/check_research_governance.py` matched versions and DOIs as substrings of whole files, so another manuscript's row
+  or an old history line could satisfy a check, and it accepted any classification text. It now checks each manuscript's
+  own row of `manuscripts/README.md` and its README's current-version statement (the first version line must state it; a
+  `/versions/vX` record also checks its parent README), requires the four methodology 13 classifications, and prints the
+  long-running problems without a governance record as information. The HW record's compound classifications were mapped
+  (3 rows to primary-manuscript, 1 to research-record); no other record was stale.
+- Decision: the guard keeps its adoption-based scope; bougard-joret, central-configurations, hoa-mnh, jacobian-conjecture,
+  navier-stokes, tau-conjecture and unsplittable-flow-cost adopt methodology 13 at their next strategic review.
+- Verification (CAOS_MANAGE `wip/caos-research/hw-hwb096-verify-2026-11-16.md`): every planted defect fails the new guard,
+  five of them passed the old one; four minor findings closed by a fix pass and re-checked CLOSED
+  (`wip/caos-research/hw-hwb096-recheck-2026-11-16.md`).
+

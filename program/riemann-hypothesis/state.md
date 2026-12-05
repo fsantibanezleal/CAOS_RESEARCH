@@ -1,5 +1,65 @@
 # Riemann hypothesis state
 
+## Parked on 2026-11-24: the effort moves to the four open Millennium problems
+
+2026-11-24: Felipe: "but the Riemann hypothesis was resolved, what are you doing exactly"; "is the generalization part of the millennium problem" (it is not); "continue with the four open ones, dont stop". The effort moves to the four problems open inside their prize statements (P vs NP, Hodge, Birch and Swinnerton-Dyer, the Yang-Mills mass gap): `program/millennium-review-2026-11-22.md`, correction of 2026-11-24. This programme is parked: line F (the mechanism of the proof beyond abelian fields; RH-068 to RH-073) is outside the prize statement and continues only where its reading feeds the Birch and Swinnerton-Dyer path map (`program/bsd/`); line B (simple zeros in short intervals) is parked after RH-067, done and merged on 2026-11-22. Only the watch readings of the proof's verification (RH-055: 2026-11-24, 2026-11-28) stay scheduled.
+
+## Research reopened by the user, 2026-11-21: the formal proof of 2026-11-20
+
+Felipe, 2026-11-21: "review last claim fromanthopic, that they solver riemnann hypoteshis, read and research online on ma depth for allthe new works on thata proelm, and verify if any space o research is opn, work in maimum depth in all relevant remaining areas of the prolem.improve the plan for that prolean workin maimumdepth". This lifts the pause of 2026-10-04 for the work named in the plan of 2026-11-21.
+
+On 2026-11-20 a Lean proof of the Riemann hypothesis and of the generalized hypothesis for Dirichlet L-functions was
+released (L. Alpoge with Claude, alpo.ge; 175,187 files, no written proof). As of the readings of 2026-11-21: three
+independent kernel designs accept it, two independent builds give the same export, the statements are Mathlib's own
+and only the three standard axioms are used; the reference-kernel run on the export, the end-to-end Comparator run
+and a sandboxed build are pending; experts reserve judgment on the mathematics. This programme checked itself the
+formal statements against Mathlib at the pinned commit and proved the last analytic step on paper. Record:
+`context/2026-11-21-claimed-proof-review.md`, `context/2026-11-21-windowed-landau-endgame.md`.
+
+Programme position: the hypothesis is treated as a formally verified statement whose acceptance is in progress.
+Every result is stated unconditionally or explicitly under the hypothesis. Nothing of this programme is part of,
+or progress toward, that proof.
+
+Effect on the published results. `short-interval-levinson` (0.534) is still the only theorem found below Wang's
+0.5501 for simple zeros in short intervals. The distinct-zero constants of `distinct-zero-gram` (0.8371747...,
+0.8373797...) are superseded as records by Knausgard, arXiv:2610.08965 (0.83900..., 2026-10-06), and, once the
+hypothesis is accepted, every global unconditional proportion is dominated by the results under the hypothesis
+(19/27 simple, 0.8477 distinct). No manuscript states anything false; no version is forced.
+
+Since 2026-11-22: line F (cross-field lines; research-lines-2026-11-22.md) runs alongside line B; first attempt: the mechanism of the proof beyond abelian fields.
+
+Current focus: RH-F16 (review). Next: RH-F17 (simple zeros in short intervals under the hypothesis, every theta >
+1/2). RH-F4 is held.
+
+Done on 2026-11-21 under RH-F16: EXP-029 PASS (the explicit formula of the weighted sum at 460 points, the bound of
+the hypothesis up to 10^8); the note on the last step read twice by a reviewer other than the writer and corrected
+(version 2 proves the window form of Landau's theorem under positive residues at real poles only, the hypothesis of
+the formal lemma). Watch reading 1 done on 2026-11-22 (dossier section 10: the Lean and Mathlib communities,
+endorsed by the Lean FRO and the Mathlib Initiative, certify the statement and the proof of the Riemann hypothesis;
+the sandboxed rebuild gives a byte-identical export; the MIT page's Lean-kernel run on the export and end-to-end
+Comparator run still running; no written proof; no statement of Anthropic or the Clay Institute). Open under RH-F16:
+the watch readings of 2026-11-24 and 2026-11-28.
+
+Done on 2026-11-21 for RH-F17 (paper work, allowed before the gate): the pair correlation barrier in closed form,
+confirmed on Wang's text; the source preflight (no discrete moment of zeta' and no theorem on simple zeros on
+windows below T^0.5501 in the literature read); the target T1, 1 - 8/(2 theta + 1)^3 under the Riemann hypothesis
+and the hypothesis for Dirichlet L-functions, with its error budget and proof obligations
+(`context/2026-11-21-short-window-discrete-moments-target.md`); and a reduction of T1 to three named inputs
+(`context/2026-11-21-window-moments-by-subtraction.md`: the published identities are additive in the height, so
+only the mean square on the window, a pointwise bound for twisted coefficient sums under the two hypotheses, and
+the derivative of the main terms remain; backlog RH-067, RH-062, RH-061). T1 is a target, not a theorem. The
+barrier note and the target note were read by a reviewer and corrected (the barrier holds for test functions
+supported in the band; under the hypothesis a relaxation reaches about 0.5487, and inputs beyond the band under the
+hypothesis for Dirichlet L-functions are unexamined); the reduction note was read by the same reviewer (the
+additivity and its seven formulas confirmed; six minor findings applied). The first input was located in the
+programme's own manuscript (the mollified moment on a short window), up to three checks (backlog RH-067).
+
+## Correction, 2026-11-14
+
+`sharp-three-point-kernel` v0.03, version DOI 10.5281/zenodo.24227401, concept
+10.5281/zenodo.22940290. Only the sharp ratio theorem is claimed; the kernel-level inequality uses Wang's
+Fourier identity and ratio step from the replaced arXiv:2609.24167v1 and is conditional. Research stays paused.
+
 ## Correction, 2026-11-02
 
 `sharp-three-point-kernel` v0.02, version DOI 10.5281/zenodo.23895875, concept

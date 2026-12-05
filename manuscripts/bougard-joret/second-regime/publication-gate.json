@@ -1,0 +1,23 @@
+{
+  "release_ready": true,
+  "record_id": 24231735,
+  "version": "0.04",
+  "version_doi": "10.5281/zenodo.24231735",
+  "concept_doi": "10.5281/zenodo.24044537",
+  "scope": "Second-regime note v0.04: adds the characterisation, for alpha >= 3 and conditional on Didin's Theorem 3, of the extremal graphs without a clique partition (EXP-014), f = c from Didin's Theorem 3 alone, the experimental design, the ablation of the prune and the limitations sections (EXP-005 to EXP-014).",
+  "bytes": 809752,
+  "md5": "dcb1ca6c441d8187a5e087ffe6289bee",
+  "sha256": "17167eb8af5ab3d89d942587e9aab7c51072d2b62298ee143c836e9f3c2da17a",
+  "tex_sha256": "800b68456e3e77e7178ae84881f2179bf690276f1dba99586b45a25053d2e5d8",
+  "metadata_sha256": "cdad9c629d59b4d956160cecad1ef0bb0af414f0067575e5e05d6b7dc1df920a",
+  "warnings": 0,
+  "overfull": 0,
+  "underfull": 0,
+  "pages": 37,
+  "rendered_pages_reviewed": 37,
+  "qa_date": "2026-11-14",
+  "voice_gate": "clean",
+  "sole_human_author": "Felipe Santibanez-Leal",
+  "orcid": "0000-0002-0150-3246",
+  "independent_review": "wip/caos-research/bj-exp014-proof-review-2026-11-14.md (CAOS_MANAGE): proof CORRECT WITH FIXES; v0.04 manuscript CHANGES REQUIRED (R1 to R9) then N1 to N6 at the re-check, all applied in 16d63f81 and dfe1de80"
+}

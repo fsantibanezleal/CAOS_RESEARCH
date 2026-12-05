@@ -143,3 +143,71 @@ External status: disproved (Putman arXiv:2608.10012; Goedgebeur, Jooken, Máčaj
 Plan change (assessment): unchanged; rank 1; PCC-F6 stays active. First bounded action: EXP-015 as ordered in `RESUME.md` section 5 (6-poles from the cyclically 5-edge-connected snarks of order at most 28, sector matrices, closures); close PCC-F6 if no zero-trace element exists.
 
 Source: [portfolio review](../../../../program/portfolio-review-2026-10-30.md).
+
+## 2026-11-14 - colorable-only-by-itself v0.02 published (10.5281/zenodo.24230853)
+
+- Revision from the independent audit (CAOS_MANAGE wip/caos-research/msaudit-pc-2026-11-10.md, D1): the membership of
+  both 52-vertex counterexamples in H_3 is stated as conditional on Observation 10 of arXiv:2608.10028v4, in the title
+  as well ("The Two 52-Vertex Counterexamples to the Petersen Coloring Conjecture Are Colorable Only by Themselves If No Counterexample Has at Most 38 Vertices"); the formula and the certification pipeline as algorithms with proofs (symmetry breaking,
+  implied attach clauses); tables of the refuted and undecided orders, the 21 controls, the ablation and the SHA-256
+  values; 11,238 words, 15 equations, 7 figures, 9 tables, 25 references, 2 algorithms.
+- Independent review (CAOS_MANAGE wip/caos-research/pc-cobi-v02-review-2026-11-14.md): CHANGES REQUIRED (title blocker,
+  incomplete bibliography, Algorithm 2 placement, 14 minors), all fixed; re-check closed the rest. The planted SAT
+  control at scale (audit plan item 6) is not done and is stated in the Limitations.
+- Release: 39 gates passed; 33 pages, 700,579 bytes, SHA-256
+  f7393db50890501728c04ba1fb57177a05f667b5dfd367bb23e43df3473f9c39; a fresh unauthenticated download equals the frozen
+  file.
+
+## 2026-11-15 - consequence-audit v0.07 published (10.5281/zenodo.24239715)
+
+- Revision from the independent audit (CAOS_MANAGE `wip/caos-research/msaudit-pc-2026-11-10.md`, D2): encodings and
+  certification as algorithms with formula sizes checked by `make_tables.py --check`, consolidated tables of the
+  invariants, pair sweeps, rings and four-poles generated from the artifacts, a validation section, conditional
+  statements marked (MMM Proposition 2 and Theorem 4), a proof of the 3-connectivity of frames, citations updated
+  (arXiv:2608.10028 v4, Theorem 8 for the even orders), the rings of copies of G52 renamed C_t, and the title
+  re-derived: "Exact Invariants of Five Counterexamples to the Petersen Coloring Conjecture: Covers, Flows, Defect Two
+  and Unbounded Abnormal Edges". Independent review (CAOS_MANAGE `wip/caos-research/pc-consequence-audit-v07-review-2026-11-14.md`):
+  CHANGES REQUIRED, re-check CHANGES REQUIRED (commit hashes), second fix pass verified.
+- Record errata found by the review (the verdicts are not edited; the paper uses the artifact values): the GJMMMU author
+  is Nikolay Ulyanov (corrected in `context/references.md`); EXP-008 `verdict.md` says "four instances" where its
+  artifacts give five timeouts; EXP-010 `verdict.md` says "7 complete, 5 partial" where its artifacts give six and six;
+  the hypothesis commits printed in the EXP-002, EXP-003 and EXP-004 verdicts (4ea64f5, e1e7a3b) do not exist in the
+  repository; the commits that add those hypothesis files are 9821fbf4, ecd3bb3d and 571d9fe4.
+- Release: 39 gates passed; 35 pages, 677,106 bytes, SHA-256
+  12f8c16fbdd11b56bf43591d4984993d2fb4d882162a93c793a29f909a44f067.
+
+## 2026-11-15 - unbounded-defect v0.03 published (10.5281/zenodo.24239832)
+
+- Revision from the independent audit (CAOS_MANAGE `wip/caos-research/msaudit-pc-2026-11-10.md`, D3): Algorithms for
+  the sector matrices, the exact and antichain closures with certificate and the certificate check, with costs; F1 to F5
+  reported, F4 and F5 undecided; the 203-ring comparison stated as one-sided, with the block re-check status (46 of 81)
+  and the G52 control; generated tables of the 1,890 six-pole splits, the G52 charge spectrum, the ring computations and
+  the transmitted sets (546 of 949 decided); the transitivity proof for distances 0 to 3; the flower-snark corollary
+  machine-verified for k = 5, 7, 9 with the periodicity beyond marked conjectural; superedge rings stated with the
+  identity at every junction. Title: "Conduction of cut-space classes through multipoles: unbounded Petersen defect on cyclically 4-edge-connected cubic graphs and transfer semigroups of rings of 6-poles".
+- Independent review (CAOS_MANAGE `wip/caos-research/pc-unbounded-defect-v03-review-2026-11-14.md`): CHANGES REQUIRED,
+  re-check CHANGES REQUIRED (abstract scope), second fix pass applied as specified.
+- Release: 39 gates passed; 35 pages, 805,518 bytes, SHA-256
+  0eedaae3e928469738e585a97bf76e545ec07c3209fa67b6e5527febefa54417.
+
+## 2026-11-16 - EXP-015: no zero-trace ring of two superedge blocks of F, or of three over F22 (F: every block of the cyclically 5-edge-connected snarks of order at most 26, the distance-5 blocks at order 28) (PCB-034)
+
+- Hypothesis frozen 2026-11-15 (90040939) before any code: the six sector matrices of every superedge block G - u - w of F
+  (every block of the 16 cyclically 5-edge-connected snarks of order at most 26, and the distance-5 blocks of the 75 of
+  order 28; House of Graphs lists with SHA-256 sums), rings of two generators of F (R1) and cyclic rings of three over F22
+  (R2) tested for a zero diagonal in all six sectors; R3 the trace against CaDiCaL on 500 random rings; R4 the G52 control.
+- Result (verdict CONFIRMED): 3,057 blocks computed; 591,009,390 unordered pairs of distinct generators with 0 zero-trace
+  (1,836,486 non-simple pairs of generator triples excluded); 206,425,071 ordered triples over F22 (68,808,751 cyclic triples of distinct
+  generators) with 0 zero-trace; R3 500 of 500; R4 holds. Every ring tested is Petersen colorable; no counterexample and no
+  answer to Problem 11 of arXiv:2608.10028v4 is claimed. The E sector has a nonzero diagonal for every pair although the
+  E matrices have an empty intersection and a full union over the blocks (open). Deviation: the second solver is Glucose 4
+  (MiniSat 2.2 of python-sat 1.9.dev22 crashes on this device).
+- Independent verification (CAOS_MANAGE `wip/caos-research/pc-exp015-verify-2026-11-16.md`): a SAT-free enumeration matched
+  all 3,057 packed blocks entry by entry; own trace code found 0 zero traces on 2,000,000 R1 pairs, every pair with the
+  order-10 block and 200,000 R2 triples; VERIFIED WITH CHANGES (six minor record fixes: C1, C3, C4, C6 and C7 applied in b6ddda57, C2 in the implementer report
+  in CAOS_MANAGE).
+- Focus: by the rule of the 2026-10-06 review, PCC-F6 closes because EXP-015 found no zero-trace block; the closure and
+  the next focus are decided at the strategic review (`research-governance.json`, PCC-F6 review note). Disposition:
+  research record (a finite negative result; `unbounded-defect` takes a new version only for a correction, a ring of
+  6-poles without a Petersen coloring, or the exact abnormal-edge numbers).
+
