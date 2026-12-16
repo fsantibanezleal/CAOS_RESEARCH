@@ -4,7 +4,7 @@ Date: 2026-09-05. Authority: EXP-003 proof and verdict. The theorem and manuscri
 
 Two final pdflatex passes completed successfully. Seven pages were rendered at 110 dpi and every page visually inspected: title and provenance, equations, five-type diagram, complete proofs, rejected shortcut, finite evidence and bibliography. No final LaTeX warning, unresolved reference, overfull or underfull box remained. All 101 repository tests and focused Ruff checks passed. The separate NetworkX audit checked all 48 full complement connectivities and its four LF-normalized SHA-256 bindings were independently rechecked.
 
-The PDF is a preprint, not externally peer reviewed or formally verified. The DOI draft was reserved only after proof validation; the actual API conceptrecid 22343021 confirmed the reserved concept DOI. The exact Bougard bracket endpoint remains unresolved. Published v0.02 of the first-shell paper is unchanged. Final public verification is recorded separately after publication.
+The v0.01 PDF is a preprint, not externally peer reviewed or formally verified. The DOI draft was reserved only after proof validation; the actual API conceptrecid 22343021 confirmed the reserved concept DOI. At v0.01 the exact Bougard bracket endpoint remained unresolved; EXP-004 later closed it in v0.04. Published v0.02 of the first-shell paper was unchanged in this historical validation round. The v0.01 public verification is retained in `publication-verification-v0.01.json`.
 
 # Version 0.05 validation
 
@@ -14,4 +14,4 @@ Changes validated: the prior-work section defines Z(d) from AEY Definition 4.2 a
 
 Build: two pdflatex passes, 0 warnings, 0 overfull or underfull boxes. Voice check: clean. Depth check (temporary root with a stand-in coverage.json): see the delegation report. Not recorded in the artifacts and therefore marked unverified in the text: the z3, Python and NetworkX versions of EXP-004, the hardware, and the exact Python patch version of EXP-003.
 
-The auditor's own scripts for the EXP-004 proof review were not archived; the text reports the review scope and does not use its outputs as evidence. Published v0.04 is DOI 10.5281/zenodo.23965193; this text is a draft for a later version and was neither released nor reviewed by a reader other than the writer.
+The auditor's own scripts for the EXP-004 proof review were not archived; the text reports the review scope and does not use its outputs as evidence. Published v0.04 is DOI 10.5281/zenodo.23965193. The draft was subsequently reviewed independently, corrected and published as v0.05 at DOI 10.5281/zenodo.24232146 after 39 release gates. The current generic receipt is `publication-verification.json`; the immutable v0.01 receipt is retained separately.

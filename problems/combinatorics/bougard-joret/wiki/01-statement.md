@@ -18,8 +18,12 @@ The [EXP-003 proof](../experiments/EXP-003-triangle-free-next-matching/proof.md)
 
 $$T(d,d+1)=d^2+d+2.$$
 
-This is the next-matching slice of the intermediate-range conjecture of Ahanjideh, Ekim, and Yildiz. The same expression is the sharp edge maximum for triangle-free graphs of order $2d+3$ and maximum degree at most $d$. Complementation supplies the separate consequence
+This is the next-matching slice of the intermediate-range conjecture of Ahanjideh, Ekim, and Yildiz. The same expression is the sharp edge maximum for triangle-free graphs of order $2d+3$ and maximum degree at most $d$. Complementation initially supplied the one-edge bracket
 
 $$d^2+4d+1\le f(2d+3,2,d+2)\le d^2+4d+2.$$
 
-The exact Bougard-Joret endpoint and the full matching conjecture remain undetermined here. The [source review](../context/2026-09-05-next-matching-review.md) distinguishes the new upper-bound proof from the known BET construction and finite values.
+[EXP-004](../experiments/EXP-004-bracket-endpoint/verdict.md) closes it uniformly:
+
+$$f(2d+3,2,d+2)=d^2+4d+2\qquad(d\ge7).$$
+
+Every fixed-order maximizer in the complementary triangle-free problem contains two vertices with the same $d$ neighbours. The resulting $K_{2,d}$ forces a cut of size $d+1$ in its complement and excludes the lower endpoint. The full matching conjecture remains undetermined. The [source review](../context/2026-09-05-next-matching-review.md) distinguishes the new upper-bound proof from the known BET construction and finite values.
