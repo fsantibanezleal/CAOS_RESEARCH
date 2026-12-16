@@ -118,24 +118,28 @@
     "version_notes": "Adds a prior-work section that defines the Ahanjideh-Ekim-Yıldız threshold Z(d) exactly and gives a computation-free proof of d + 1 < Z(d) for every d ≥ 7 (for d = 7, 9, 11 it was known only from the integer-programming values of Banak, Ekim and Taşkın), a computations section with the four algorithms (five-type enumeration, certificate checks, independent audit, configuration-split satisfiability search) with commands, versions where recorded, run times and hashes, results tables and figures generated from the archived artifacts, a validation section that reports the unfinished global search, an ablation, the proof edits (the sum step in the case q = p, renamed symbols) and the current second-regime paper. The theorems T(d, d + 1) = d² + d + 2 and f(2d + 3, 2, d + 2) = d² + 4d + 2 are unchanged."
   },
   "publication": {
-    "record_id": 22343022,
-    "doi": "10.5281/zenodo.22343022",
+    "record_id": 24232146,
+    "doi": "10.5281/zenodo.24232146",
     "concept_doi": "10.5281/zenodo.22343021",
-    "version": "0.01",
-    "public_url": "https://zenodo.org/records/22343022",
-    "public_file_url": "https://zenodo.org/api/records/22343022/files/bougard-joret-next-matching-v0.01.pdf/content",
+    "version": "0.05",
+    "public_url": "https://zenodo.org/records/24232146",
+    "public_file_url": "https://zenodo.org/api/records/24232146/files/bougard-joret-next-matching-v0.05.pdf/content",
     "publication_verified": true,
     "latest_version_verified": true,
-    "unauthenticated_fresh_download_matches": true,
-    "bytes": 352871,
-    "md5": "ae0b33876aedff56f7eb17bd0c32ee33",
-    "sha256": "2dbce0d07fcd8b7afab8864cc2cf03d37a753356d395036725b8428ca56b6680",
-    "verified_utc": "2026-09-05T12:19:24.518300+00:00",
-    "pdf_pages": 7,
-    "visual_qa": "all seven pages rendered and inspected; no final LaTeX warnings",
-    "tests": "101 passed",
-    "experiment": "EXP-003-triangle-free-next-matching",
-    "research_commit": "ece3361",
-    "scope": "T(d,d+1)=d^2+d+2 for all d>=7; full AEY conjecture and exact Bougard bracket endpoint unresolved"
+    "live_metadata_rechecked_utc": "2026-12-16T18:18:00Z",
+    "release_gate": "publication-gate.json",
+    "release_gates_passed": 39,
+    "bytes": 774952,
+    "md5": "67bf2a3affcd96ab588fad9edf13add7",
+    "sha256": "9216fc30312a6cd9055481212c8e5cf78e9379e20c31e4238ba6f78b000137db",
+    "local_frozen_pdf_matches_release_gate": true,
+    "public_download_recheck": "blocked by Zenodo HTTP 403 unusual-traffic filter on 2026-12-16; live record metadata, latest-version id, file size and MD5 matched the release gate",
+    "pdf_pages": 28,
+    "visual_qa": "all 28 pages rendered and reviewed; zero LaTeX warnings, overfull boxes or underfull boxes",
+    "experiments": [
+      "EXP-003-triangle-free-next-matching",
+      "EXP-004-bracket-endpoint"
+    ],
+    "scope": "T(d,d+1)=d^2+d+2 and f(2d+3,2,d+2)=d^2+4d+2 for all d>=7; full AEY conjecture remains open"
   }
 }

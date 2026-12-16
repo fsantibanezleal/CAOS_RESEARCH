@@ -16,7 +16,7 @@ Let T(d, m) be the maximum number of edges of a triangle-free graph with maximum
 - Evidence: `problems/combinatorics/bougard-joret/experiments/EXP-003-triangle-free-next-matching/` and `EXP-004-bracket-endpoint/` (proofs, certificates, the independent audit, the configuration-split satisfiability runs).
 - `main.tex` is the paper; `main.pdf` is its build (28 pages, 774,952 bytes, SHA-256 `9216fc30312a6cd9055481212c8e5cf78e9379e20c31e4238ba6f78b000137db` per `publication-gate.json`).
 - `make_tables_figures.py` generates `numbers.tex`, `tables/*.tex` and `figures/*.pdf` from the EXP-003 and EXP-004 artifacts.
-- Release records: `publication-gate.json` (v0.05) and `publication-verification.json` (the v0.01 receipt).
+- Release records: `publication-gate.json` and `publication-verification.json` (current v0.05), plus `publication-verification-v0.01.json` (the immutable historical v0.01 receipt).
 
 ## Version history
 
